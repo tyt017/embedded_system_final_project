@@ -1,0 +1,25 @@
+FreeRTOS/timers.o: ../FreeRTOS/timers.c \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/FreeRTOS.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/FreeRTOSConfig.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/projdefs.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/portable.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/deprecated_definitions.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/portable/ARM_CM4F/portmacro.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/mpu_wrappers.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/task.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/list.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/queue.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/task.h \
+ C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/timers.h
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/FreeRTOS.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/FreeRTOSConfig.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/projdefs.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/portable.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/deprecated_definitions.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/portable/ARM_CM4F/portmacro.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/mpu_wrappers.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/task.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/list.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/queue.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/task.h:
+C:/Users/YaTong/STM32CubeIDE/workspace_1.17.0/lab_0/FreeRTOS/include/timers.h:
